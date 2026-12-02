@@ -1,0 +1,17 @@
+*.user
+*.user.*
+*.autosave
+Makefile*
+*_plugin_import.cpp
+/.qmake.stash
+/.qmake.cache
+build/
+build-*/
+*.o
+*.obj
+*.a
+*.so*
+*.exe
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
